@@ -171,3 +171,34 @@ footer {
     color: #4338ca;
     font-size: 24px;
 }
+.project {
+    padding: 80px 10%;
+    text-align: center;
+    background: #f8fafc;
+}
+
+.project h2 {
+    color: #4338ca;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.project h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.project p {
+    font-size: 17px;
+    color: #475569;
+    margin-bottom: 25px;
+}
+
+.project img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    margin-bottom: 25px;
+}
